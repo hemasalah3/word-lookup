@@ -1,0 +1,6 @@
+PySide6
+pynput
+pytesseract
+Pillow
+requests
+deep-translator
